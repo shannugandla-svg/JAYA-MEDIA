@@ -1,0 +1,41 @@
+# robots.txt for Jaya Media (https://jayamedia.in/)
+# Allow search engines and generative AI agents to crawl and index public content
+
+User-agent: *
+Allow: /
+Disallow: /.vscode/
+
+# Generative AI & LLM Search Crawlers (SearchGPT, Perplexity, Claude, Apple Intelligence)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap Location
+Sitemap: https://jayamedia.in/sitemap.xml

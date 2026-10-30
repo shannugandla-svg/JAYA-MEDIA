@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jayamedia.in/</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <!-- Signature Portfolio Visuals for Google Image Search -->
+    <image:image>
+      <image:loc>https://jayamedia.in/images/hero-stage.jpg</image:loc>
+      <image:title>Luxury Wedding Mandap Stage Architecture by Jaya Media</image:title>
+      <image:caption>Bespoke luxury wedding mandap stage with crystal chandeliers and royal floral arches across India.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/corporate-stage.jpg</image:loc>
+      <image:title>Grand Corporate Concert and Leadership Summit Stage</image:title>
+      <image:caption>Corporate annual summit and concert production with dynamic lighting trusses and multi-panel LED video backdrops.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/brand-promotion.jpg</image:loc>
+      <image:title>Casagrand Luxury Portal Experiential Brand Launch</image:title>
+      <image:caption>Corporate experiential illuminated portal tunnel and VIP red carpet entrance by Jaya Media.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/corporate-keynote.jpg</image:loc>
+      <image:title>CredTech Global CCC Leadership Summit Keynote Stage</image:title>
+      <image:caption>Executive leadership summit stage with ultra-wide 4K LED presentation screen and keynote podium.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/brand-launch-pkb.jpg</image:loc>
+      <image:title>Panchkesari Badera Luxury Jewelry Brand Launch</image:title>
+      <image:caption>Heritage jewelry brand showcase with illuminated golden scalloped archways and floral pedestals.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/diamond-expo.jpg</image:loc>
+      <image:title>Golubhai Badalji Diamond Expo Pavilion</image:title>
+      <image:caption>Exhibition stall fabrication with security-grade diamond vitrines and B2B VIP buyer lounges.</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://jayamedia.in/images/corporate-expo.jpg</image:loc>
+      <image:title>Akoirah Luxury Brand Exhibition Pavilion</image:title>
+      <image:caption>Bespoke exhibition booth with floral entrance columns and custom illuminated plinths.</image:caption>
+    </image:image>
+  </url>
+</urlset>

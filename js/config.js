@@ -12,6 +12,7 @@ const SITE_CONFIG = {
   businessName: "Jaya Media",
   businessTagline: "Your Vision, Our Creation.",
   shortBio: "We bring your dream celebrations to life with exceptional event planning, stunning decorations, and flawless execution across India.",
+  websiteUrl: "https://jayamedia.in",
 
   // Contact Details
   location: "India",
