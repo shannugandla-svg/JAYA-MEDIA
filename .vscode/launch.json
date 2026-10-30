@@ -1,0 +1,32 @@
+{
+    // VS Code Launch & Debug Configuration for Jaya Media
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch in Chrome (Direct File - Recommended)",
+            "type": "chrome",
+            "request": "launch",
+            "file": "${workspaceFolder}/index.html"
+        },
+        {
+            "name": "Launch in Edge (Direct File)",
+            "type": "msedge",
+            "request": "launch",
+            "file": "${workspaceFolder}/index.html"
+        },
+        {
+            "name": "Launch via Live Server (http://localhost:5500)",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://127.0.0.1:5500/index.html",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Launch via Localhost (http://localhost:8080)",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

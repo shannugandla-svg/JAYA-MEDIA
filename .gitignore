@@ -1,0 +1,16 @@
+# Operating System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor & IDE Directories
+.vscode/*
+!.vscode/launch.json
+.idea/
+
+# Temporary / Scratch Files
+*.tmp
+*.log
+test_*.png
+temp-*.*
+f7212ec1-*.jpg
